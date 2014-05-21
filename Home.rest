@@ -1,0 +1,32 @@
+Invenio wiki
+============
+
+See our old wiki: http://invenio-software.org/ 
+
+Build status by branch
+======================
+
+- maint-1.0:
+
+.. image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=maint-1.0
+    :target: https://travis-ci.org/inveniosoftware/invenio
+
+- maint-1.1:
+
+.. image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=maint-1.1
+    :target: https://travis-ci.org/inveniosoftware/invenio
+
+- master:
+
+.. image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=master
+    :target: https://travis-ci.org/inveniosoftware/invenio
+
+- next:
+
+.. image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=next
+    :target: https://travis-ci.org/inveniosoftware/invenio
+
+- pu:
+
+.. image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=pu
+    :target: https://travis-ci.org/inveniosoftware/invenio
