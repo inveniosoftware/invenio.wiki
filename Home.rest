@@ -1,12 +1,10 @@
-==============
- Invenio wiki
-==============
+Invenio wiki
+============
 
 See our old wiki: http://invenio-software.org/
 
 Invenio build status
 ====================
-
 
 ========= ==================
 branch    status
@@ -17,7 +15,6 @@ master    |travis-master|
 next      |travis-next|
 pu        |travis-pu|
 ========= ==================
-
 
 .. |travis-maint-1.0| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=maint-1.0
     :target: https://travis-ci.org/inveniosoftware/invenio
@@ -34,12 +31,12 @@ pu        |travis-pu|
 .. |travis-pu| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=pu
     :target: https://travis-ci.org/inveniosoftware/invenio
 
-Invenio Triage
+Invenio triage
 ==============
 
 Open issues without maint/master/next branch: *(should be zero)*
 
-* `issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+not+%28label%3Amaint-0.99+or+label%3Amaint-1.0+or+label%3Amaint-1.1+or+label%3Amaster+or+label%3Anext%29+>`_
+* `issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+-label%3Amaint-0.99+-label%3Amaint-1.0++-label%3Amaint-1.1++-label%3Amaster++-label%3Anext>`_
 
 Open issues without milestones: *(should be zero)*
 
