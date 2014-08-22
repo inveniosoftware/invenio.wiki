@@ -1,5 +1,6 @@
-Invenio wiki
-============
+==============
+ Invenio wiki
+==============
 
 See our old wiki: http://invenio-software.org/
 
@@ -32,3 +33,26 @@ pu        |travis-pu|
 
 .. |travis-pu| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=pu
     :target: https://travis-ci.org/inveniosoftware/invenio
+
+Invenio Triage
+==============
+
+Open issues without maint/master/next branch: *(should be zero)*
+
+* `issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+not+%28label%3Amaint-0.99+or+label%3Amaint-1.0+or+label%3Amaint-1.1+or+label%3Amaster+or+label%3Anext%29+>`_
+
+Open issues without milestones: *(should be zero)*
+
+* `issues with missing milestone on maint-0.99 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-0.99+no%3Amilestone>`_
+* `issues with missing milestone on maint-1.0 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.0+no%3Amilestone>`_
+* `issues with missing milestone on maint-1.1 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.1+no%3Amilestone>`_
+* `issues with missing milestone on master <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaster+no%3Amilestone>`_
+* `issues with missing milestone on next <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Anext+no%3Amilestone>`_
+
+Open issues without assignee: *(should be close to zero)*
+
+* `issues with missing assignee on maint-0.99 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-0.99+no%3Aassignee>`_
+* `issues with missing assignee on maint-1.0 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.0+no%3Aassignee>`_
+* `issues with missing assignee on maint-1.1 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.1+no%3Aassignee>`_
+* `issues with missing assignee on master <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaster+no%3Aassignee>`_
+* `issues with missing assignee on next <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Anext+no%3Aassignee>`_
