@@ -36,7 +36,8 @@ Invenio triage
 
 Open issues without maint/master/next branch: *(should be zero)*
 
-* `issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+-label%3Amaint-0.99+-label%3Amaint-1.0++-label%3Amaint-1.1++-label%3Amaster++-label%3Anext>`_
+* `open issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+-label%3Amaint-0.99+-label%3Amaint-1.0++-label%3Amaint-1.1++-label%3Amaster++-label%3Anext>`_
+* `open PRs with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+-label%3Amaint-0.99+-label%3Amaint-1.0++-label%3Amaint-1.1++-label%3Amaster++-label%3Anext>`_
 
 Open issues without milestones: *(should be zero)*
 
