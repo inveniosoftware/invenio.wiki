@@ -41,16 +41,10 @@ Open issues without maint/master/next branch: *(should be zero)*
 
 Open issues without milestones: *(should be zero)*
 
-* `issues with missing milestone on maint-0.99 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-0.99+no%3Amilestone>`_
-* `issues with missing milestone on maint-1.0 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.0+no%3Amilestone>`_
-* `issues with missing milestone on maint-1.1 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.1+no%3Amilestone>`_
-* `issues with missing milestone on master <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaster+no%3Amilestone>`_
-* `issues with missing milestone on next <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Anext+no%3Amilestone>`_
+* `open issues without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone>`_
+* `open PRs without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Amilestone>`_
 
 Open issues without assignee: *(should be close to zero)*
 
-* `issues with missing assignee on maint-0.99 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-0.99+no%3Aassignee>`_
-* `issues with missing assignee on maint-1.0 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.0+no%3Aassignee>`_
-* `issues with missing assignee on maint-1.1 <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaint-1.1+no%3Aassignee>`_
-* `issues with missing assignee on master <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Amaster+no%3Aassignee>`_
-* `issues with missing assignee on next <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+label%3Anext+no%3Aassignee>`_
+* `open issues without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee>`_
+* `open PRs without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Aassignee>`_
