@@ -11,6 +11,9 @@ branch    status
 ========= ==================
 maint-1.0 |travis-maint-1.0|
 maint-1.1 |travis-maint-1.1|
+maint-1.2 |travis-maint-1.2|
+maint-2.0 |travis-maint-2.0|
+legacy    |travis-legacy|
 master    |travis-master|
 next      |travis-next|
 pu        |travis-pu|
@@ -20,6 +23,15 @@ pu        |travis-pu|
     :target: https://travis-ci.org/inveniosoftware/invenio
 
 .. |travis-maint-1.1| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=maint-1.1
+    :target: https://travis-ci.org/inveniosoftware/invenio
+
+.. |travis-maint-1.2| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=maint-1.2
+    :target: https://travis-ci.org/inveniosoftware/invenio
+
+.. |travis-maint-2.0| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=maint-2.0
+    :target: https://travis-ci.org/inveniosoftware/invenio
+
+.. |travis-legacy| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=legacy
     :target: https://travis-ci.org/inveniosoftware/invenio
 
 .. |travis-master| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=master
@@ -34,10 +46,10 @@ pu        |travis-pu|
 Invenio triage
 ==============
 
-Open issues without maint/master/next branch: *(should be zero)*
+Open issues without maint/legacy/master/next branches: *(should be zero)*
 
-* `open issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+-label%3Amaint-0.99+-label%3Amaint-1.0++-label%3Amaint-1.1++-label%3Amaster++-label%3Anext>`_
-* `open PRs with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+-label%3Amaint-0.99+-label%3Amaint-1.0++-label%3Amaint-1.1++-label%3Amaster++-label%3Anext>`_
+* `open issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+-label%3Amaint-0.99+-label%3Amaint-1.0+-label%3Amaint-1.1+-label%3Amaint-1.2+-label%3Amaint-2.0+-label%3Alegacy+-label%3Amaster+-label%3Anext>`_
+* `open PRs with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+-label%3Amaint-0.99+-label%3Amaint-1.0+-label%3Amaint-1.1+-label%3Amaint-1.2+-label%3Amaint-2.0+-label%3Alegacy+-label%3Amaster+-label%3Anext>`_
 
 Open issues without milestones: *(should be zero)*
 
