@@ -46,11 +46,6 @@ pu        |travis-pu|
 Invenio triage
 ==============
 
-Open issues without maint/legacy/master/next branches: *(should be zero)*
-
-* `open issues with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+-label%3Amaint-0.99+-label%3Amaint-1.0+-label%3Amaint-1.1+-label%3Amaint-1.2+-label%3Amaint-2.0+-label%3Alegacy+-label%3Amaster+-label%3Anext>`_
-* `open PRs with missing branch <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+-label%3Amaint-0.99+-label%3Amaint-1.0+-label%3Amaint-1.1+-label%3Amaint-1.2+-label%3Amaint-2.0+-label%3Alegacy+-label%3Amaster+-label%3Anext>`_
-
 Open issues without milestones: *(should be zero)*
 
 * `open issues without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone>`_
