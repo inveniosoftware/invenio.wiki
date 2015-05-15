@@ -48,10 +48,10 @@ Invenio triage
 
 Open issues without milestones: *(should be zero)*
 
-* `open issues without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone>`_
-* `open PRs without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Amilestone>`_
+* `open issues without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone+-label:rfc>`_
+* `open PRs without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Amilestone+-label:rfc>`_
 
 Open issues without assignee: *(should be close to zero)*
 
-* `open issues without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee>`_
-* `open PRs without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Aassignee>`_
+* `open issues without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+-label:rfc>`_
+* `open PRs without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Aassignee+-label:rfc>`_
