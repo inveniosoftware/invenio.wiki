@@ -1,5 +1,10 @@
 Temporary page to follow build status of Invenio 3.0 packages.
 
+[Open Issues](https://github.com/issues?utf8=✓&q=user%3Ainveniosoftware+is%3Aopen+milestone%3Av1.0.0+is%3Aissue+)
+
+[Open PRs](https://github.com/issues?utf8=✓&q=user%3Ainveniosoftware+is%3Aopen+milestone%3Av1.0.0+is%3Apr+)
+
+
 | Package | Build Status | Coverage | PyPI version |
 | ------- | ------------ | -------- | ------------ |
 | [inveniosoftware/flask-breadcrumbs](https://github.com/inveniosoftware/flask-breadcrumbs)  | [![Build Status](https://travis-ci.org/inveniosoftware/flask-breadcrumbs.svg?branch=master)](https://travis-ci.org/inveniosoftware/flask-breadcrumbs) | [![Coverage Status](https://coveralls.io/repos/inveniosoftware/flask-breadcrumbs/badge.svg?branch=master&service=github)](https://coveralls.io/github/inveniosoftware/flask-breadcrumbs?branch=master) | [![PyPI](https://img.shields.io/pypi/v/flask-breadcrumbs.svg)](http://pypi.python.org/pypi/flask-breadcrumbs/)
