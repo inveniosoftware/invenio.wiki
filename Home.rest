@@ -1,8 +1,3 @@
-Invenio wiki
-============
-
-See our old wiki: http://invenio-software.org/
-
 Invenio build status
 ====================
 
@@ -15,8 +10,6 @@ maint-1.2 |travis-maint-1.2|
 maint-2.0 |travis-maint-2.0|
 legacy    |travis-legacy|
 master    |travis-master|
-next      |travis-next|
-pu        |travis-pu|
 ========= ==================
 
 .. |travis-maint-1.0| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=maint-1.0
@@ -43,15 +36,30 @@ pu        |travis-pu|
 .. |travis-pu| image:: https://travis-ci.org/inveniosoftware/invenio.png?branch=pu
     :target: https://travis-ci.org/inveniosoftware/invenio
 
+Invenio 3
+=========
+
+- `Invenio 3 roadmap <https://github.com/inveniosoftware/invenio/wiki/Invenio-3.0-Roadmap>`_
+- `Invenio 3 build status <https://github.com/inveniosoftware/invenio/wiki/Invenio-3.0-Build-Status>`_
+
 Invenio triage
 ==============
 
 Open issues without milestones: *(no RFC, no WIP; should be zero)*
 
-* `open issues without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone+-label:rfc+-label:wip>`_
-* `open PRs without milestone <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Amilestone+-label:rfc+-label:wip>`_
+* `open issues without milestone <https://github.com/issues?q=user%3Ainveniosoftware+is%3Aopen+is%3Aissue+no%3Amilestone+-label:rfc+-label:wip>`_
+* `open PRs without milestone <https://github.com/issues?q=user%3Ainveniosoftware+is%3Aopen+is%3Apr+no%3Amilestone+-label:rfc+-label:wip>`_
 
 Open issues without assignee: *(no RFC, no WIP; should be close to zero)*
 
-* `open issues without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+-label:rfc+-label:wip>`_
-* `open PRs without assignee <https://github.com/inveniosoftware/invenio/issues?q=is%3Aopen+is%3Apr+no%3Aassignee+-label:rfc+-label:wip>`_
+* `open issues without assignee <https://github.com/issues?q=user%3Ainveniosoftware+is%3Aopen+is%3Aissue+no%3Aassignee+-label:rfc+-label:wip>`_
+* `open PRs without assignee <https://github.com/issues?q=user%3Ainveniosoftware+is%3Aopen+is%3Apr+no%3Aassignee+-label:rfc+-label:wip>`_
+
+Invenio resources
+=================
+
+- home page: http://inveniosoftware.org/
+- documentation: http://invenio.readthedocs.io/
+- chat room: https://gitter.im/inveniosoftware/invenio
+- twitter (announcements): https://twitter.com/inveniosoftware
+- twitter (developers): https://twitter.com/inveniosoftware/lists/invenio-developers
