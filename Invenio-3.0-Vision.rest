@@ -1,0 +1,6 @@
+Invenio 3.0 Vision (2015-04-01)
+===============================
+
+The vision guidelines for future Invenio 3.0 framework of independent packages:
+
+.. image:: http://simko.home.cern.ch/simko//tmp/invenio-3-roadmap-2015-04-01/invenio-3-vision.png
