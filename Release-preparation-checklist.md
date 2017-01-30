@@ -1,5 +1,3 @@
-# Release preparation checklist
-
 ## Prerequisites:
 
 Checkout Invenio cookiecutter template:
