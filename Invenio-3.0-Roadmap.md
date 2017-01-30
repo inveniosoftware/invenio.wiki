@@ -35,11 +35,11 @@
   - [ ] Records-REST
   - [ ] OAIServer
 
-(note: modules are listed in rough dependency order.)
+Each module should be checked according to the [release preparation checklist](https://github.com/inveniosoftware/invenio/wiki/Release-preparation-checklist).
 
-Each module should be checked according to the [release preparation checklist](https://github.com/inveniosoftware/invenio/wiki/Release-preparation-checklist)
+(note: modules are listed in rough dependency order)
 
-CERN IT have allocated 30+ person weeks (mixed senior and junior developers) for this milestone during Q1.
+**Resources**: CERN IT have allocated 30+ person weeks (mixed senior and junior developers) for this milestone during Q1.
 
 # Invenio 3.0 Roadmap (2016-07-11)
 
