@@ -2,6 +2,8 @@
 
 **Goal:** Release the packages listed below as release candidates.
 
+**Resources**: CERN IT have allocated 30+ person weeks (mixed senior and junior developers) for this milestone during Q1.
+
 - Base (estimated 5 person weeks):
   - [ ] Assets
   - [ ] Celery
@@ -37,9 +39,7 @@
 
 Each module should be checked according to the [release preparation checklist](https://github.com/inveniosoftware/invenio/wiki/Release-preparation-checklist).
 
-(note: modules are listed in rough dependency order)
-
-**Resources**: CERN IT have allocated 30+ person weeks (mixed senior and junior developers) for this milestone during Q1.
+Note: This roadmap is only concerned with preparing a final release of Invenio v3. Invenio v3 already has large suite of additional modules and services are constantly working in parallel on new modules and features.
 
 # Invenio 3.0 Roadmap (2016-07-11)
 
