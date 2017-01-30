@@ -1,0 +1,66 @@
+# Invenio 3.0 Roadmap for February/March 2017
+
+**Goal:** Release the packages listed below as release candidates.
+
+- Base (estimated 5 person weeks):
+  - [ ] Assets
+  - [ ] Celery
+  - [x] Config
+  - [ ] DB
+  - [x] Formatter
+  - [ ] I18N
+  - [ ] Logging
+  - [x] Mail
+  - [ ] REST
+  - [ ] Base
+  - [ ] Theme
+  - [x] Admin
+
+- Auth (estimated 3 person weeks):
+  - [ ] Accounts
+  - [ ] Access
+  - [ ] UserProfiles
+  - [ ] OAuth2Server
+  - [ ] OAuthClient
+
+- Metadata (estimated 5 person weeks):
+  - [ ] Search-JS
+  - [ ] JSONSchemas
+  - [ ] PIDStore
+  - [ ] Records
+  - [ ] Search
+  - [ ] Indexer
+  - [ ] Records-UI
+  - [ ] Search-UI
+  - [ ] Records-REST
+  - [ ] OAIServer
+
+(note: modules are listed in rough dependency order.)
+
+Each module should be checked according to the [release preparation checklist](https://github.com/inveniosoftware/invenio/wiki/Release-preparation-checklist)
+
+CERN IT have allocated 30+ person weeks (mixed senior and junior developers) for this milestone during Q1.
+
+Teams working
+
+# Invenio 3.0 Roadmap (2016-07-11)
+
+The roadmap to the stable Invenio v3.0.0 release:
+
+![](http://simko.home.cern.ch/simko/tmp/invenio-3-beta-planning-2016-07-11/invenio-3.0.0b1.png)
+
+Tracking progress via GitHub searches:
+
+- https://github.com/issues?q=user%3Ainveniosoftware+milestone%3AI3B-API-Docs
+- https://github.com/issues?q=user%3Ainveniosoftware+milestone%3AI3B-Search
+- https://github.com/issues?q=user%3Ainveniosoftware+milestone%3AI3B-Deposit
+- https://github.com/issues?q=user%3Ainveniosoftware+milestone%3AI3B-Access
+- https://github.com/issues?q=user%3Ainveniosoftware+milestone%3AI3B-Release
+
+Tracking progress via Kanban boards:
+
+- https://waffle.io/inveniosoftware/invenio?milestone=I3B-API-Docs
+- https://waffle.io/inveniosoftware/invenio?milestone=I3B-Search
+- https://waffle.io/inveniosoftware/invenio?milestone=I3B-Deposit
+- https://waffle.io/inveniosoftware/invenio?milestone=I3B-Access
+- https://waffle.io/inveniosoftware/invenio?milestone=I3B-Release
