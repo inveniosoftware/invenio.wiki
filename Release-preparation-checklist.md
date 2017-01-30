@@ -4,9 +4,6 @@ Checkout Invenio cookiecutter template:
 
 ```console
 $ git clone https://github.com/inveniosoftware/cookiecutter-invenio-module.git
-$ cd cookiecutter-invenio-module
-$ git checkout feature-betareview
-$ cd ..
 ```
 
 ## 1. Analyse module
