@@ -39,7 +39,7 @@
 
 Each module should be checked according to the [release preparation checklist](https://github.com/inveniosoftware/invenio/wiki/Release-preparation-checklist).
 
-Note: This roadmap is only concerned with preparing a final release of Invenio v3. Invenio v3 already has large suite of additional modules and services are constantly working in parallel on new modules and features.
+Note: This roadmap is only concerned with preparing a final release of Invenio v3. Invenio v3 already has large suite of additional modules and service teams are constantly working in parallel on new modules and features.
 
 # Invenio 3.0 Roadmap (2016-07-11)
 
