@@ -6,7 +6,7 @@
 
 - Base (estimated 5 person weeks):
   - [ ] Assets
-  - [ ] Celery
+  - [x] Celery
   - [x] Config
   - [ ] DB
   - [x] Formatter
