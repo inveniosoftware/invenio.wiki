@@ -10,7 +10,7 @@
   - [x] Config
   - [ ] DB
   - [x] Formatter
-  - [ ] I18N
+  - [x] I18N
   - [x] Logging
   - [x] Mail
   - [ ] REST
