@@ -5,7 +5,7 @@
 **Resources**: CERN IT have allocated 30+ person weeks (mixed senior and junior developers) for this milestone during Q1.
 
 - Base (estimated 5 person weeks):
-  - [ ] Assets
+  - [x] Assets
   - [x] Celery
   - [x] Config
   - [ ] DB
