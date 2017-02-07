@@ -128,6 +128,8 @@ carefully reviewed if needed or not.
     -   [ ] ``matrix > fast_finish: true``
     -   [ ] ``python``: Remove ``3.3`` and ``2.6`` if present.
     -   [ ] Check remaining attributes for large discrepancies.
+    -   [ ] Make sure the ``deploy`` section has a correct structure as in https://github.com/inveniosoftware/cookiecutter-invenio-module/pull/94/files
+        -   [ ] ``on:`` contains the ``condition: $DEPLOY = true``, with one of the ``env:`` entries above setting it.
 -   [ ] ``tests/conftest.py``
     -   [ ] Check ``instance_path`` and ``app`` fixtures. Should be using
         ``@pytest.yield_fixture`` and ``app`` fixture should create application
