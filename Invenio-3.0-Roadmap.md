@@ -26,7 +26,7 @@
   - [ ] OAuthClient
 
 - Metadata (estimated 5 person weeks):
-  - [ ] Search-JS
+  - [x] Search-JS
   - [ ] JSONSchemas
   - [ ] PIDStore
   - [ ] Records
