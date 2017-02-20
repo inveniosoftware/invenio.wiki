@@ -15,7 +15,7 @@
   - [x] Mail
   - [ ] REST
   - [ ] Base
-  - [ ] Theme
+  - [x] Theme
   - [x] Admin
 
 - Auth (estimated 3 person weeks):
