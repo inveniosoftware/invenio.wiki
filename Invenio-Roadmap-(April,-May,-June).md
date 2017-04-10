@@ -1,4 +1,7 @@
-**Goal:** Release the packages listed below as release candidates.
+**Goals:** 
+
+- Release the packages listed below as release candidates.
+- Implement new maintainer system.
 
 **Resources**: CERN IT have allocated 2x2 weeks sprints (May 15-26 and June 12-23) with all developers from the section participating in one of the two sprints.
 
