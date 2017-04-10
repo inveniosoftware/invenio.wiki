@@ -1,5 +1,3 @@
-# Invenio 3.0 Roadmap for April/May/June 2017
-
 **Goal:** Release the packages listed below as release candidates.
 
 **Resources**: CERN IT have allocated 2x2 weeks sprints (May 15-26 and June 12-23) with all developers from the section participating in one of the two sprints.
