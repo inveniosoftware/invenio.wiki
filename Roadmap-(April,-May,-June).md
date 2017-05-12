@@ -6,6 +6,7 @@
 **Resources**: CERN IT have allocated 2x2 weeks sprints (May 15-26 and June 12-23) with all developers from the section participating in one of the two sprints.
 
 - Base (estimated 5 person weeks):
+  - [x] App
   - [x] Assets
   - [x] Celery
   - [x] Config
