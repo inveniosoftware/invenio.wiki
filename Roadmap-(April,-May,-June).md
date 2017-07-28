@@ -15,15 +15,15 @@
   - [x] I18N
   - [x] Logging
   - [x] Mail
-  - [ ] REST
+  - [x] REST
   - [ ] Base
   - [x] Theme
   - [x] Admin
 
 - Auth (estimated 3 person weeks):
-  - [ ] Accounts
+  - [x] Accounts
   - [ ] Access
-  - [ ] UserProfiles
+  - [x] UserProfiles
   - [ ] OAuth2Server
   - [ ] OAuthClient
 
