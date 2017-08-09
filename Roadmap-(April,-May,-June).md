@@ -22,7 +22,7 @@
 
 - Auth (estimated 3 person weeks):
   - [x] Accounts
-  - [ ] Access
+  - [x] Access
   - [x] UserProfiles
   - [ ] OAuth2Server
   - [ ] OAuthClient
@@ -30,10 +30,10 @@
 - Metadata (estimated 5 person weeks):
   - [x] Search-JS
   - [ ] JSONSchemas
-  - [ ] PIDStore
+  - [x] PIDStore
   - [ ] Records
   - [ ] Search
-  - [ ] Indexer
+  - [x] Indexer
   - [ ] Records-UI
   - [ ] Search-UI
   - [ ] Records-REST
