@@ -1,0 +1,33 @@
+- Base:
+  - [x] App
+  - [x] Assets
+  - [x] Celery
+  - [x] Config
+  - [ ] DB
+  - [x] Formatter
+  - [x] I18N
+  - [x] Logging
+  - [x] Mail
+  - [x] REST
+  - [ ] Base
+  - [x] Theme
+  - [x] Admin
+
+- Auth bundle:
+  - [x] Accounts
+  - [x] Access
+  - [x] UserProfiles
+  - [x] OAuth2Server
+  - [x] OAuthClient
+
+- Metadata bundle:
+  - [x] Search-JS
+  - [ ] JSONSchemas
+  - [x] PIDStore
+  - [ ] Records
+  - [ ] Search
+  - [x] Indexer
+  - [ ] Records-UI
+  - [ ] Search-UI
+  - [ ] Records-REST
+  - [ ] OAIServer
