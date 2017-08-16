@@ -1,7 +1,3 @@
-==========================
- Invenio 3.0 Build Status
-==========================
-
 See also [Invenio 3.0 module list](http://invenio.readthedocs.io/en/latest/modules/index.html).
 
 
