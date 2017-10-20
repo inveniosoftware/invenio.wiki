@@ -22,10 +22,10 @@
 
 - Metadata bundle:
   - [x] Search-JS
-  - [ ] JSONSchemas
+  - [x] JSONSchemas
   - [x] PIDStore
-  - [ ] Records
-  - [ ] Search
+  - [x] Records
+  - [x] Search
   - [x] Indexer
   - [ ] Records-UI
   - [ ] Search-UI
