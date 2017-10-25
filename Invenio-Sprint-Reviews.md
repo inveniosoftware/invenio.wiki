@@ -1,4 +1,11 @@
-# Week 41-42
+# 2017 Week 47-48 (upcoming)
+
+### Focus:
+
+- Metadata bundle: Finalize Invenio-Records-UI, Invenio-Search-UI, Invenio-Records-REST, Invenio-OAIServer.
+- License change implementation
+
+# 2017 Week 41-42 
 
 ### Statistics:
 
@@ -8,7 +15,7 @@
 
 ### Focus:
 
-- Finalized Invenio-Records, Invenio-Search, Invenio-JSONSchemas.
+- Metadata bundle: Finalize Invenio-Records, Invenio-Search, Invenio-JSONSchemas.
 - Fix new bugs in Base/Auth bundles.
 
 ### Highlights:
@@ -50,7 +57,7 @@
 - Invenio-App-ILS:
   - Test for ensuring all records export formats are working.
 
-# Week 31-32
+# 2017 Week 31-32
 
 ### Statistics:
 
