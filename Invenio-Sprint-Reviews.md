@@ -5,7 +5,7 @@
 - Metadata bundle: Finalize Invenio-Records-UI, Invenio-Search-UI, Invenio-Records-REST, Invenio-OAIServer.
 - License change implementation
 
-# 2017 Week 41-42 
+# 2017 Week 41-42 (finished)
 
 ### Statistics:
 
@@ -57,7 +57,7 @@
 - Invenio-App-ILS:
   - Test for ensuring all records export formats are working.
 
-# 2017 Week 31-32
+# 2017 Week 31-32 (finished)
 
 ### Statistics:
 
