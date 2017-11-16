@@ -3,7 +3,7 @@
   - [x] Assets
   - [x] Celery
   - [x] Config
-  - [ ] DB
+  - [x] DB
   - [x] Formatter
   - [x] I18N
   - [x] Logging
