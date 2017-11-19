@@ -1,4 +1,6 @@
 - Base:
+  - [ ] Base
+  - [x] Admin
   - [x] App
   - [x] Assets
   - [x] Celery
@@ -9,9 +11,7 @@
   - [x] Logging
   - [x] Mail
   - [x] REST
-  - [ ] Base
   - [x] Theme
-  - [x] Admin
 
 - Auth bundle:
   - [x] Accounts
