@@ -26,7 +26,7 @@
   - [x] PIDStore
   - [x] Records
   - [x] Search
-  - [x] Indexer
+  - [ ] Indexer
   - [ ] Records-UI
   - [ ] Search-UI
   - [ ] Records-REST
