@@ -3,6 +3,7 @@
   - [x] Admin
   - [x] App
   - [x] Assets
+  - [x] Cache
   - [x] Celery
   - [x] Config
   - [x] DB
