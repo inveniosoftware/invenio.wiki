@@ -10,9 +10,9 @@ Afterwards, each group will present them at the next coming Invenio Developer Fo
 
 Please sign up (and mark your preferred date) using the Doodle below:
 
-[Doodle](https://doodle.com/poll/iumngmyg8ynqwkgb)
+https://doodle.com/poll/iumngmyg8ynqwkgb
 
-Please reply by Thursday Feb 8th evening.
+Please reply by Thursday, Feb 8th evening.
 
 ### Groups
 I suggest we try to make groups of around 2-3 people. Groups should possibly include one person already experienced in the framework, and one person who've never tried the framework before.
