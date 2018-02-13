@@ -1,5 +1,5 @@
 - Base:
-  - [ ] Base
+  - [X] Base
   - [x] Admin
   - [x] App
   - [x] Assets
